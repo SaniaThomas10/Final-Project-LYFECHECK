@@ -64,16 +64,7 @@ function JournalPrompt() {
 
       {/* journal inspiration heading */}
       <div className="journal-prompt-header">
-
-        <span
-          className="journal-prompt-icon"
-          aria-hidden="true"
-        >
-          ✦
-        </span>
-
         <h2>Journal Inspiration</h2>
-
       </div>
 
       {/* explains what the journal prompt is for */}

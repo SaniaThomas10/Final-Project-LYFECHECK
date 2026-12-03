@@ -191,15 +191,6 @@ function Journal() {
             onEntrySaved={loadEntries}
           />
 
-          {/* manually refreshes journal history */}
-          <button
-            type="button"
-            className="journal-refresh-button"
-            onClick={loadEntries}
-          >
-            Refresh Journal Entries
-          </button>
-
         </section>
 
         {/* saved journal entries */}
