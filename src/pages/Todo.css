@@ -1,0 +1,71 @@
+
+/* to-do page */
+
+.todo-page {
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 30px 20px;
+  box-sizing: border-box;
+}
+
+
+/* page header */
+
+.todo-page-header {
+  margin-bottom: 30px;
+}
+
+
+/* page heading */
+
+.todo-page-header h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+
+/* page description */
+
+.todo-page-header p {
+  font-size: 1rem;
+  color: #fffdfd;
+  line-height: 1.6;
+}
+
+
+/* task section */
+
+.todo-page-content {
+  width: 100%;
+}
+
+
+/* keeps the task component spacious */
+
+.todo-page-content .daily-tasks {
+  width: 100%;
+  min-width: 0;
+}
+
+
+/* adjusts the page for smaller screens */
+
+@media (max-width: 600px) {
+  .todo-page {
+    padding: 20px 14px;
+  }
+
+  .todo-page-header {
+    margin-bottom: 24px;
+  }
+
+  .todo-page-header h1 {
+    font-size: 1.7rem;
+  }
+
+  .todo-page-header p {
+    font-size: 0.9rem;
+  }
+}

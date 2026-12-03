@@ -1,0 +1,485 @@
+
+/* journal page */
+.journal-page {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 30px 20px;
+}
+
+/* page header */
+.journal-page-header {
+  margin-bottom: 30px;
+}
+
+.journal-page-header h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+  color: #ffffff;
+}
+
+.journal-page-header p {
+  color: #fffdfd;
+  line-height: 1.6;
+}
+
+/* journal layout */
+.journal-layout {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 24px;
+  align-items: start;
+}
+
+.journal-write-section,
+.journal-history-section {
+  min-width: 0;
+}
+
+/* journal history */
+.journal-history-section {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 24px;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.06);
+  color: #1f1f1f;
+}
+
+/* journal history header */
+.journal-history-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.journal-history-header h2 {
+  margin: 0;
+  color: #1f1f1f;
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.journal-history-header span {
+  color: #555555;
+  font-size: 0.9rem;
+}
+
+/* search and filters */
+.journal-filters {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+/* search input */
+.journal-page .journal-filters input[type="search"] {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #dddddd;
+  border-radius: 10px;
+  font: inherit;
+  background-color: #ffffff !important;
+  color: #000000 !important;
+  -webkit-text-fill-color: #000000 !important;
+  caret-color: #000000;
+  color-scheme: light;
+}
+
+/* search placeholder */
+.journal-filters input[type="search"]::placeholder {
+  color: #777777;
+  -webkit-text-fill-color: #777777;
+  opacity: 1;
+}
+
+/* search focus */
+.journal-filters input[type="search"]:focus {
+  outline: 2px solid #9b76c9;
+  outline-offset: 2px;
+  border-color: #9b76c9;
+}
+
+/* favorites filter */
+.journal-favorites-filter {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.9rem;
+  color: #1f1f1f;
+}
+
+.journal-favorites-filter input[type="checkbox"] {
+  accent-color: #9b76c9;
+  cursor: pointer;
+}
+
+
+/* mood filter section */
+
+.journal-mood-filter {
+  padding: 14px;
+  background-color: #f8f5fc;
+  border: 1px solid #eae3f3;
+  border-radius: 12px;
+}
+
+
+/* mood filter heading */
+
+.journal-mood-filter-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.journal-mood-filter-header h3 {
+  margin: 0;
+  color: #544561;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+
+/* holds the mood filter buttons */
+
+.journal-filter-mood-options {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 7px;
+}
+
+
+/* individual mood filter button */
+
+.journal-page .journal-filter-mood {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+
+  padding: 7px 11px;
+  border: 1px solid transparent;
+  border-radius: 20px;
+
+  background-color: #eeebf1;
+  color: #555555;
+
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+
+  transition: background-color 0.2s ease,
+              border-color 0.2s ease,
+              color 0.2s ease;
+}
+
+
+/* changes the filter button when hovered */
+
+.journal-page .journal-filter-mood:hover {
+  background-color: #e9dff5;
+  color: #7041b4;
+}
+
+
+/* highlights the active mood filter */
+
+.journal-page .journal-filter-mood.selected {
+  background-color: #e9dcff;
+  color: #7041b4;
+  border-color: #9b76c9;
+}
+
+
+/* keyboard focus for mood filters */
+
+.journal-page .journal-filter-mood:focus-visible {
+  outline: 2px solid #9b76c9;
+  outline-offset: 2px;
+}
+
+
+/* clears the selected mood filter */
+
+.journal-clear-mood-filter {
+  padding: 4px 8px;
+  border: none;
+  background: transparent;
+  color: #7952a8;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.journal-clear-mood-filter:hover {
+  text-decoration: underline;
+}
+
+
+/* clears all active filters */
+
+.journal-clear-all-filters {
+  align-self: flex-start;
+  padding: 8px 12px;
+  border: 1px solid #e5dced;
+  border-radius: 8px;
+  background-color: #f3edff;
+  color: #7041b4;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.journal-clear-all-filters:hover {
+  background-color: #e9dcff;
+}
+
+
+/* journal entry list */
+
+.journal-entry-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+
+/* journal entry card */
+
+.journal-entry-card {
+  padding: 18px;
+  background: #f8f7fc;
+  border: 1px solid #eae5f3;
+  border-radius: 12px;
+  color: #1f1f1f;
+}
+
+
+/* journal entry header */
+
+.journal-entry-header {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.journal-entry-header h3 {
+  margin: 0 0 6px;
+  color: #1f1f1f;
+  font-size: 1.1rem;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+.journal-entry-header time {
+  color: #555555;
+  font-size: 0.85rem;
+}
+
+
+/* mood label displayed on a saved journal entry */
+
+.journal-entry-mood {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  width: fit-content;
+
+  margin-top: 10px;
+  padding: 5px 10px;
+
+  border: 1px solid #e0d1f5;
+  border-radius: 20px;
+
+  background-color: #eee4fc;
+  color: #7041b4;
+
+  font-size: 12px;
+  font-weight: 600;
+}
+
+
+/* journal entry content */
+
+.journal-entry-content {
+  margin: 16px 0;
+  line-height: 1.6;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  color: #1f1f1f;
+}
+
+
+/* favorite button */
+
+.journal-favorite-button {
+  border: none;
+  background: transparent;
+  color: #9b76c9;
+  font-size: 1.6rem;
+  cursor: pointer;
+}
+
+.journal-favorite-button:hover {
+  color: #7952a8;
+}
+
+
+/* journal buttons */
+
+.journal-delete-button,
+.journal-refresh-button {
+  border: none;
+  border-radius: 8px;
+  padding: 10px 16px;
+  cursor: pointer;
+  font: inherit;
+}
+
+
+/* delete button */
+
+.journal-delete-button {
+  background: #fce8e8;
+  color: #a52a2a;
+}
+
+.journal-delete-button:hover {
+  background: #f8d4d4;
+}
+
+
+/* refresh button */
+
+.journal-refresh-button {
+  margin-top: 12px;
+  background: #eee7f8;
+  color: #63458c;
+}
+
+.journal-refresh-button:hover {
+  background: #e0d3f3;
+}
+
+
+/* empty journal message */
+
+.journal-empty {
+  color: #555555;
+  text-align: center;
+  padding: 30px 12px;
+}
+
+
+/* date filter section */
+
+.journal-date-filter {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+
+/* date filter label */
+
+.journal-date-filter label {
+  color: #222222;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+
+/* date selection input */
+
+.journal-page .journal-date-filter input[type="date"] {
+  padding: 10px 14px;
+  border: 1px solid #dddddd;
+  border-radius: 10px;
+  background-color: #ffffff;
+  color: #000000;
+  -webkit-text-fill-color: #000000;
+  color-scheme: light;
+  font-size: 14px;
+}
+
+
+/* clear date button */
+
+.journal-clear-date {
+  padding: 10px 14px;
+  border: 1px solid #dddddd;
+  border-radius: 10px;
+  background-color: #f3edff;
+  color: #6233c1;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+
+/* clear date button hover */
+
+.journal-clear-date:hover:not(:disabled) {
+  background-color: #e6d9ff;
+}
+
+
+/* disabled clear date button */
+
+.journal-clear-date:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+
+/* responsive layout */
+
+@media (max-width: 850px) {
+  .journal-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+/* adjusts the layout for smaller screens */
+
+@media (max-width: 600px) {
+  .journal-page {
+    padding: 20px 14px;
+  }
+
+  .journal-history-section {
+    padding: 18px;
+  }
+
+  .journal-history-header h2 {
+    font-size: 1.25rem;
+  }
+
+  .journal-mood-filter {
+    padding: 12px;
+  }
+
+  .journal-page .journal-filter-mood {
+    padding: 6px 9px;
+    font-size: 11px;
+  }
+}
+
+
+/* reduces animations when requested by the user */
+
+@media (prefers-reduced-motion: reduce) {
+  .journal-page .journal-filter-mood {
+    transition: none;
+  }
+}
