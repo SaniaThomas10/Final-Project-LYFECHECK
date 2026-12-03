@@ -1,8 +1,4 @@
 
-/* ==========================================
-   LYFE CHECK — DARK CHROME NAVIGATION
-   ========================================== */
-
 .navbar {
   width: 100%;
   position: relative;
@@ -187,9 +183,7 @@
   border-bottom-color: var(--lyfe-hot-pink);
 }
 
-/* ==========================================
-   RESPONSIVE NAVIGATION
-   ========================================== */
+/*Responsive navigation*/
 
 @media (max-width: 650px) {
 
